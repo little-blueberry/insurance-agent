@@ -1,0 +1,33 @@
+# 环境变量 
+.env
+*.env
+!.env.example
+
+# Python 虚拟环境和缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node 前端依赖
+node_modules/
+dist/
+.vite/
+
+# 日志和本地数据库
+*.log
+*.sqlite
+*.db
+
+# 系统和 IDE 文件
+.DS_Store
+.vscode/
+.idea/
+
+# 忽略 Jupyter Notebooks 文件夹
+notebooks/
+*.ipynb
+
+# 忽略前端的 TS 编译缓存文件
+*.tsbuildinfo
